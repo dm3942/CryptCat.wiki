@@ -34,7 +34,7 @@ Machine A: Connects to the listening port 1234 and receives the message.
 ## Machine to Machine
 Machine A: Creates a listening port 1234
 
-**cryptcat.exe -k SecretKeyUnderBobs -l -p 1234 < hobbit.txt **
+**cryptcat.exe -k SecretKeyUnderBobs -l -p 1234 < hobbit.txt**
 
 Machine B: Connects to the listening port 1234 and receives the message.
 
