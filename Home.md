@@ -10,29 +10,35 @@ Visual Studio Community 2019, install "Desktop development with C++" and ".NET d
 # Compile
 Start a command prompt, change directory then run nmake.exe
 
-C:\> CD C:\PathToCode\cryptcat_nt_1.2.2\
+C:\> **CD C:\PathToCode\cryptcat_nt_1.2.2\**
 
-C:\PathToCode\cryptcat_nt_1.2.2\> "c:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.28.29333\bin\Hostx64\x64\nmake.exe"
+C:\PathToCode\cryptcat_nt_1.2.2\> **"c:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.28.29333\bin\Hostx64\x64\nmake.exe"**
 
 # Example Execution
 How do you use it?  
 
 ## Prep
-Copy the cryptcat.exe and hobbit.txt to C:\Test or folder of your choosing.
+Copy the **cryptcat.exe** and **hobbit.txt** to C:\Test or folder of your choosing.
 
 ## Local Test
 Machine A: Creates a listening port 1234
-    cryptcat.exe -k SecretKeyUnderBobs -l -p 1234 < hobbit.txt
+
+**cryptcat.exe -k SecretKeyUnderBobs -l -p 1234 < hobbit.txt**
+
 Machine A: Connects to the listening port 1234 and receives the message.
-    cryptcat.exe -k SecretKeyUnderBobs 127.0.0.1 1234
+
+**cryptcat.exe -k SecretKeyUnderBobs 127.0.0.1 1234**
 
 ![Run cryptcat](https://github.com/dm3942/CryptCat/blob/main/images/2021-03-05%2000_01_30-cmd-cryptcat.png)
 
 ## Machine to Machine
 Machine A: Creates a listening port 1234
-    cryptcat.exe -k SecretKeyUnderBobs -l -p 1234 < hobbit.txt 
+
+**cryptcat.exe -k SecretKeyUnderBobs -l -p 1234 < hobbit.txt **
+
 Machine B: Connects to the listening port 1234 and receives the message.
-    cryptcat.exe -k SecretKeyUnderBobs <IPAddressOfMachineA> 1234
+
+**cryptcat.exe -k SecretKeyUnderBobs <IPAddressOfMachineA> 1234**
 
 
 # Appendix
