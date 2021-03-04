@@ -1,6 +1,10 @@
 # CryptCat
 cryptcat is like netcat for windows with optional symmetric encryption using twofish.
 
+Note: In order for the transmission of the message to be secure, a 16+ character password should be use. 
+It is assumed that the shared password is transferred to the recipient securely. 
+
+
 # Requirements
 Visual Studio Community 2019, install "Desktop development with C++" and ".NET desktop deployment". Visual Studio is required for nmake.exe, cl.exe, linker.exe and a number of libraries.
 
