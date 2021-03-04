@@ -10,15 +10,15 @@ Visual Studio Community 2019, install "Desktop development with C++" and ".NET d
 # Compile
 Start a command prompt, change directory then run nmake.exe
 
-C:>
-CD C:\PathToCode\cryptcat_nt_1.2.2\
+C:\> CD C:\PathToCode\cryptcat_nt_1.2.2\
 
-C:\PathToCode\cryptcat_nt_1.2.2\ > "c:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.28.29333\bin\Hostx64\x64\nmake.exe"
+C:\PathToCode\cryptcat_nt_1.2.2\> "c:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.28.29333\bin\Hostx64\x64\nmake.exe"
 
 # Example Execution
 How do you use it?  
 
-First, copy the cryptcat.exe and hobbit.txt to C:\Test
+## Prep
+Copy the cryptcat.exe and hobbit.txt to C:\Test or folder of your choosing.
 
 ## Local Test
 Machine A: Creates a listening port 1234
