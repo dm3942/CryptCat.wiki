@@ -10,7 +10,7 @@ Visual Studio Community 2019, install "Desktop development with C++" and ".NET d
 # Compile
 Start a command prompt, change directory then run nmake.exe
 
-**CD C:\PathToCode\cryptcat_nt_1.2.2\**
+**CD "C:\PathToCode\cryptcat_nt_1.2.2"**
 
 **"c:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.28.29333\bin\Hostx64\x64\nmake.exe"**
 
