@@ -5,7 +5,7 @@ Note: In order for the transmission of the message to be secure, a 16+ character
 It is assumed that the shared password is transferred to the recipient securely. 
 
 
-# Requirements
+# Requirements for Compile
 Visual Studio Community 2019, install "Desktop development with C++" and ".NET desktop deployment". Visual Studio is required for nmake.exe, cl.exe, linker.exe and a number of libraries.
 
 ![Visual Studio Install Options](https://github.com/dm3942/CryptCat/blob/main/images/2021-03-04%2023_54_15-Visual%20Studio%20Installer.png)
@@ -34,6 +34,17 @@ Machine A: Connects to the listening port 1234 and receives the message.
 **cryptcat.exe -k SecretKeyUnderBobs 127.0.0.1 1234**
 
 ![Run cryptcat](https://github.com/dm3942/CryptCat/blob/main/images/2021-03-05%2000_01_30-cmd-cryptcat.png)
+
+## Local Test 2
+Machine A: Create listener on port 1234
+
+**cryptcat.exe -k SecretKeyUnderBobs -l -p 1234 -n > received.txt**
+
+Machine A: Send encrypted message to listener
+
+**cryptcat.exe -k SecretKeyUnderBobs 127.0.0.1 1234 < hobbit.txt**
+
+![Run cryptcat](https://github.com/dm3942/CryptCat/blob/main/images/2021-03-05%2000_01_30-cmd-cryptcat_2.png)
 
 ## Machine to Machine
 Machine A: Creates a listening port 1234
